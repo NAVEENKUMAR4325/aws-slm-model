@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.env/
+
+# Model checkpoints
+model/
+runs/
+output/
+
+# Playwright browsers
+playwright/
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Tokenizer raw files
+tokenizer/*.txt
+tokenizer/*.json
+tokenizer/*.vocab
+
+# Data
+data/raw/
+data/processed/aws_corpus.txt
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -41,62 +41,29 @@ The result is a **domain-specialized language model** that generates coherent AW
 
 ---
 
-# 🧩 Architecture
-
-+------------------------------+
-| 1. Web Scraper (Playwright) |
-+------------------------------+
-|
-v
-+------------------------------+
-| 2. Raw Text Cleaner |
-+------------------------------+
-|
-v
-+------------------------------+
-| 3. Corpus Builder |
-+------------------------------+
-|
-v
-+------------------------------+
-| 4. Tokenizer (BPE) |
-+------------------------------+
-|
-v
-+------------------------------+
-| 5. GPT-2 Training From Scratch|
-+------------------------------+
-|
-v
-+------------------------------+
-| 6. Evaluation & Generation |
-+------------------------------+
-
-yaml
-Copy code
-
 ---
 
 # 📂 Project Structure
 
+```plaintext
 aws_slm_project/
 │
 ├── data/
-│ ├── raw/ # Scraped AWS docs
-│ └── processed/ # Cleaned corpus
+│   ├── raw/
+│   └── processed/
 │
-├── tokenizer/ # Custom BPE tokenizer
-│
-├── model/ # Trained GPT-2 model
+├── tokenizer/
+├── model/
 │
 ├── scripts/
-│ ├── scrape_aws.py
-│ ├── build_corpus.py
-│ ├── train_tokenizer.py
-│ ├── train_gpt2_small.py
-│ └── eval_and_sample.py
+│   ├── scrape_aws.py
+│   ├── build_corpus.py
+│   ├── train_tokenizer.py
+│   ├── train_gpt2_small.py
+│   └── eval_and_sample.py
 │
 └── README.md
+```
 
 yaml
 Copy code
